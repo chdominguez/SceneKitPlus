@@ -2,7 +2,6 @@
 //  SceneKitExtensions.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 18/4/22.
 //
 import SwiftUI
 import SceneKit
